@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-navy: #0D1B3E;
+  --color-primary-navy: #001c4b;
+  --color-honor-gold: #D4AF37;
+  --color-cream-bg: #F4EBD0;
+  --color-secondary-gold: #7a5909;
+  --color-surface-bg: #f8f9fa;
+  --font-hanken: "Hanken Grotesk", "Noto Sans TC", sans-serif;
+  --font-body: "Source Sans 3", "Noto Sans TC", sans-serif;
+}
+
+body {
+  font-family: "Source Sans 3", "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f8f9fa;
+  color: #191c1d;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-headline {
+  font-family: "Hanken Grotesk", "Noto Sans TC", sans-serif;
+}
+

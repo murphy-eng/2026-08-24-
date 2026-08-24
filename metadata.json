@@ -1,0 +1,6 @@
+{
+  "name": "劉益和教育學院",
+  "description": "劉益和教育學院官方網站 - 補教產業藍海策略新商模，包含高中/國中/國小核心課程、卓越榜單與全台分校據點資訊。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
